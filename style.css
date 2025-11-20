@@ -1,0 +1,484 @@
+/* 1. Base Styles & General Reset */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: ltr; 
+    text-align: left;
+    background-color: #0F172A; 
+    color: #E2E8F0; 
+    line-height: 1.7;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #60A5FA;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #334155;
+    padding-bottom: 10px;
+    color: #CBD5E1;
+}
+
+a {
+    color: #60A5FA;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #93C5FD;
+}
+
+ul.dense-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul.dense-list li {
+    background-color: #1E293B;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    border-left: 4px solid #60A5FA;
+}
+
+ul.dense-list li .fas {
+    color: #60A5FA;
+    margin-right: 10px;
+}
+
+.fas {
+    margin-right: 8px;
+    color: #60A5FA;
+}
+
+/* 2. Side Navigation Bar (Sidebar) */
+.sidebar {
+    height: 100%; 
+    width: 250px; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    background-color: #1A202C; 
+    padding-top: 20px;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sidebar .logo {
+    padding: 20px 25px;
+    font-size: 22px;
+    color: #FFFFFF;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    display: block;
+    border-bottom: 1px solid #334155;
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    padding: 15px 25px;
+    font-size: 16px;
+    color: #A0AEC0;
+    display: block;
+    transition: background-color 0.3s ease, color 0.3s ease, border-left 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background-color: #2D3748;
+    color: #60A5FA;
+    border-left: 5px solid #60A5FA;
+}
+
+/* 3. Main Content Area */
+.main-content {
+    margin-left: 250px; 
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.content-wrapper {
+    max-width: 1000px; 
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 4. Section Styling */
+.section {
+    padding: 80px 0;
+    margin-bottom: 40px;
+    background-color: #1E293B;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+.section-alt {
+    background-color: #152134;
+}
+
+.hero-section {
+    padding: 120px 0;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://picsum.photos/1920/1080?random=10');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    border-radius: 0;
+    box-shadow: none;
+    margin-bottom: 0;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-section h1 {
+    font-size: 4em;
+    color: #E2E8F0;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    color: #CBD5E1;
+    margin-top: 15px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-subtitle {
+    font-size: 1.1em;
+    color: #A0AEC0;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+/* 5. CTA Button */
+.cta-button {
+    background-color: #60A5FA;
+    color: #0F172A;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 30px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.cta-button:hover {
+    background-color: #93C5FD;
+    transform: translateY(-3px);
+}
+
+/* 6. Flex and Grid Layouts */
+.flex-block {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.flex-block.reverse {
+    flex-direction: row-reverse;
+}
+
+.flex-block .text-block {
+    flex: 2;
+    min-width: 300px;
+}
+
+.flex-block .image-box {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+.flex-block img {
+    width: 100%;
+    border-radius: 8px;
+    border: 3px solid #60A5FA;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.small-image {
+    max-width: 45%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid #60A5FA;
+}
+
+.grid-2-cols, .grid-3-cols, .principles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* 7. Card Styling (General) */
+.card-item {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    border-left: 5px solid #60A5FA;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card-item h3 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    color: #E2E8F0;
+}
+
+.card-item p {
+    font-size: 0.95em;
+    color: #CBD5E1;
+    flex-grow: 1;
+}
+
+.card-item .fas {
+    color: #60A5FA;
+}
+
+/* Status Cards (Specific) */
+.status-card {
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    margin-top: 30px;
+}
+
+.status-card.adhering {
+    background-color: #2D3748;
+    border-left: 8px solid #34D399;
+}
+
+.status-card.violating {
+    background-color: #2D3748;
+    border-left: 8px solid #EF4444;
+}
+
+.status-card h3 {
+    color: #E2E8F0;
+    font-size: 1.6em;
+}
+
+.status-card.adhering h3 .fas {
+    color: #34D399;
+}
+
+.status-card.violating h3 .fas {
+    color: #EF4444;
+}
+
+/* 8. Conclusion Section (التعديل النهائي مع الصورة) */
+.conclusion-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/1920/800?random=21'); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 0;
+    box-shadow: none; 
+}
+
+.conclusion-overlay {
+    background-color: rgba(50, 150, 250, 0.85); 
+    padding: 80px 0; 
+}
+
+.conclusion-section h2, .conclusion-section p, .conclusion-action p {
+    color: #0F172A; 
+}
+
+/* ⚡ تعديلات إزالة المربع الأسود ⚡ */
+.conclusion-action {
+    margin-top: 40px;
+    background-color: transparent; 
+    color: #0F172A; 
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0; 
+}
+
+.conclusion-action p {
+    color: #0F172A; 
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.final-cta {
+    background-color: #EF4444;
+    color: white;
+}
+.final-cta:hover {
+    background-color: #DC2626;
+}
+
+/* 9. Footer */
+footer {
+    background-color: #0A121F;
+    color: #A0AEC0;
+    text-align: center;
+    padding: 20px 0;
+    margin-left: 250px;
+    border-top: 1px solid #1E293B;
+}
+
+/* 10. Credits Section Styling (FINAL VERSION) */
+.credits-section {
+    background-color: #1A202C; 
+    padding: 100px 0;
+    text-align: center;
+    border-top: 5px solid #34D399; 
+}
+
+.credits-section h2 { 
+    color: #E2E8F0;
+    border-bottom-color: #475569;
+    margin-bottom: 50px;
+    font-size: 2.2em;
+}
+
+.credit-details-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Adaptive 4-column grid */
+    gap: 30px;
+    align-items: stretch;
+    margin-top: 30px;
+}
+
+/* --- Box for University Info --- */
+.university-info {
+    background-color: #1E293B;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #60A5FA;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.university-info h3 {
+    color: #E2E8F0;
+    margin-bottom: 15px;
+}
+
+.uni-link.final-cta {
+    background-color: #60A5FA;
+    color: #0F172A;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: auto; 
+    display: block;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* --- Developer and Supervisor Info --- */
+.developer-info, .supervisor-info {
+    text-align: center; 
+    background-color: #1E293B;
+    padding: 30px;
+}
+
+.developer-info h3 .fas {
+    color: #34D399;
+}
+
+.supervisor-info h3 .fas {
+    color: #FBBF24;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 1.2em;
+    color: #E2E8F0;
+    margin-bottom: 8px;
+}
+
+.id-email, .project-details {
+    font-size: 0.95em;
+    color: #A0AEC0;
+}
+
+.project-note {
+    margin-top: 60px;
+    padding: 25px;
+    background-color: #2D3748;
+    border-radius: 8px;
+    text-align: left;
+    border-left: 5px solid #60A5FA;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .credit-details-container {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* More room on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .main-content {
+        margin-left: 0;
+        padding: 20px 15px;
+    }
+    footer {
+        margin-left: 0;
+    }
+    .sidebar a {
+        display: block;
+        padding: 10px 15px;
+        border-bottom: 1px solid #334155;
+    }
+    .credit-details-container {
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+    align-items: stretch; 
+    margin-top: 30px;
+}
+}
